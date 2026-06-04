@@ -1,2 +1,1 @@
-# Alpha
-Test case sample products
+Hello World! This file is only for git testing
